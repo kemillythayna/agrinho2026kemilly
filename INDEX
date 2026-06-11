@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte & Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Agro<span>Sustentável</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#agro-forte">Agro Forte</a></li>
+                <li><a href="#producao">Produção</a></li>
+                <li><a href="#meio-ambiente">Meio Ambiente</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>A força do campo unida à preservação ambiental para alimentar as próximas gerações.</p>
+            <a href="#agro-forte" class="btn-principal">Descubra Como</a>
+        </div>
+    </section>
+
+    <section id="agro-forte" class="secao">
+        <div class="conteudo-flex">
+            <div class="texto">
+                <h2>A Força do Agro</h2>
+                <p>O conceito de <strong>Agro Forte</strong> vai além de bater recordes de colheita. Ele representa a resiliência da produção no campo, a segurança alimentar e a base econômica que movimenta o país.</p>
+                <p>Hoje, ser forte significa usar a inteligência e a inovação para produzir mais utilizando menos recursos, garantindo estabilidade para o produtor e para o consumidor.</p>
+            </div>
+            <div class="imagem">
+                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad451?auto=format&fit=crop&q=80&w=600" alt="Plantação jovem crescendo com tecnologia">
+            </div>
+        </div>
+    </section>
+
+    <section id="producao" class="secao fundo-claro">
+        <div class="conteudo-flex inverter">
+            <div class="texto">
+                <h2>Produção Eficiente</h2>
+                <p>A produção moderna se apoia na tecnologia e na otimização de processos. Através de sensores, drones e maquinários de última geração, conseguimos aplicar a quantidade exata de água e nutrientes que a planta precisa.</p>
+                <ul>
+                    <li><strong>Agricultura de Precisão:</strong> Monitoramento detalhado de cada metro quadrado.</li>
+                    <li><strong>Redução de Desperdícios:</strong> Colheitas planejadas e processos otimizados.</li>
+                </ul>
+            </div>
+            <div class="imagem">
+                <img src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&q=80&w=600" alt="Maquinário agrícola moderno operando no campo">
+            </div>
+        </div>
+    </section>
+
+    <section id="meio-ambiente" class="secao">
+        <div class="conteudo-flex">
+            <div class="texto">
+                <h2>Meio Ambiente e Conservação</h2>
+                <p>O futuro da agricultura depende diretamente do equilíbrio ecológico. Práticas sustentáveis como o plantio direto, rotação de culturas e a Integração Lavoura-Pecuária-Floresta (ILPF) protegem o solo e preservam as fontes de água.</p>
+                <blockquote>
+                    "Produzir sem destruir é o único caminho para um amanhã seguro."
+                </blockquote>
+            </div>
+            <div class="imagem">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=600" alt="Montanhas e campos verdes preservados">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroSustentável. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
