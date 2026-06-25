@@ -32,46 +32,6 @@ HTML
         </div>
     </section>
 
-    <section id="agro-forte" class="container">
-        <div class="content-flex">
-            <div class="text-area">
-                <h2>O que é o Agro Forte?</h2>
-                <p>O Agro Forte representa a resiliência e a evolução do campo. É a união entre a tradição agrícola e a inovação tecnológica para garantir que a produtividade continue crescendo sem esgotar os recursos do nosso planeta.</p>
-                <p>Com técnicas modernas de manejo, o setor se巩orça como o motor da economia, trazendo segurança alimentar para bilhões de pessoas.</p>
-            </div>
-            <div class="image-area">
-                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad451?auto=format&fit=crop&q=80&w=600" alt="Plantação tecnológica">
-            </div>
-        </div>
-    </section>
-
-    <hr>
-
-    <section id="producao" class="container bg-light">
-        <div class="content-flex reverse">
-            <div class="text-area">
-                <h2>Produção Inteligente e Responsável</h2>
-                <p>A produção moderna não foca apenas na quantidade, mas na eficiência. Utilizando agricultura de precisão, drones e sensores, conseguimos otimizar o uso de água, fertilizantes e sementes.</p>
-                <ul>
-                    <li><strong>Desperdício Zero:</strong> Maximização de cada hectare plantado.</li>
-                    <li><strong>Tecnologia no Campo:</strong> Monitoramento em tempo real da saúde da lavoura.</li>
-                </ul>
-            </div>
-            <div class="image-area">
-                <img src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&q=80&w=600" alt="Colheita moderna">
-            </div>
-        </div>
-    </section>
-
-    <hr>
-
-    <section id="meio-ambiente" class="container">
-        <div class="content-flex">
-            <div class="text-area">
-                <h2>Preservação e Meio Ambiente</h2>
-                <p>Não existe futuro para a agricultura sem a conservação do meio ambiente. O agro sustentável adota práticas como o plantio direto, a rotação de culturas e a integração lavoura-pecuária-floresta (IHTML
-
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
